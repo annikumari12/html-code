@@ -1,0 +1,28 @@
+h1{
+    text-align: center;
+    text-decoration: underline;
+    color: black;
+    
+}
+div{
+    font-size: 40px;
+    color: bisque;
+}
+
+a{
+    display: flex;
+    gap: 10rem;
+    justify-content: end;
+    color: black;
+    text-decoration: underline;
+    padding: 0.5%;
+
+}
+
+a:hover{
+    color:red ;
+}
+
+body{
+    background-color: rgb(132, 132, 45);   
+}  

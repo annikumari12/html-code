@@ -1,0 +1,44 @@
+h1{
+    text-align: center;
+    text-decoration: underline;
+}
+
+.forone{
+    text-align: center;
+    margin-top: 15vh;
+    font-size: 30px;
+    color: aliceblue;
+    
+}
+.fortwo{
+    text-align: center;
+    margin-top: 7vh;
+    font-size: 30px;
+    color: aliceblue;
+}
+
+.forthree{
+    text-align: center;
+    margin-top: 9vh;
+    
+    font-size: 30px;
+    color: aliceblue;
+}
+
+a{
+    display: flex;
+    gap: 10rem;
+    justify-content: end;
+    color: black;
+    text-decoration: underline;
+    padding: 0.5%;
+} 
+
+body{
+    background-color: rgb(132, 98, 54);
+}
+
+a:hover{
+    color: cadetblue;
+    
+}

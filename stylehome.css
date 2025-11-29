@@ -1,0 +1,36 @@
+div{
+    
+    text-align: center;
+    background-color: burlywood;
+
+
+}
+
+.first{
+    margin-top: 40vh;
+    height: 60px;
+    font-size:50px ;
+}
+.second{
+    font-size: 20px;
+}
+p{
+    margin-top: 30vh;
+    margin-left: 30vh;
+    text-decoration: underline;
+}
+
+a{
+    display: flex;
+    gap: 10rem;
+    justify-content: end;
+    color: black;
+    text-decoration: underline;
+    padding: 0.5%;
+
+}
+a:hover{
+    color: blueviolet;
+    
+    
+}
